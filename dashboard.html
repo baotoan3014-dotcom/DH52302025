@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toàn Store - Dashboard Quản Trị</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-body">
+
+    <header class="admin-header">
+        <div class="container">
+            <h1 class="logo">Toàn Store <span>Dashboard</span></h1>
+            <nav>
+                <a href="index.html">Xem Trang Chủ</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container admin-container">
+        <!-- Form thêm sản phẩm -->
+        <section class="form-section">
+            <h3>Thêm Sản Phẩm Mới</h3>
+            <form id="productForm">
+                <div class="form-group">
+                    <label for="prodName">Tên điện thoại:</label>
+                    <input type="text" id="prodName" required placeholder="Ví dụ: iPhone 15 Pro Max">
+                </div>
+                <div class="form-group">
+                    <label for="prodPrice">Giá bán (VNĐ):</label>
+                    <input type="number" id="prodPrice" required placeholder="Ví dụ: 29990000">
+                </div>
+                <div class="form-group">
+                    <label for="prodImg">Link ảnh sản phẩm:</label>
+                    <input type="text" id="prodImg" required placeholder="Nhập URL hình ảnh">
+                </div>
+                <button type="submit" class="btn btn-add">Lưu Sản Phẩm</button>
+            </form>
+        </section>
+
+        <!-- Bảng quản lý -->
+        <section class="table-section">
+            <h3>Danh Sách Quản Lý Hệ Thống</h3>
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>Hình Ảnh</th>
+                        <th>Tên Sản Phẩm</th>
+                        <th>Giá Cả</th>
+                        <th>Hành Động</th>
+                    </tr>
+                </thead>
+                <tbody id="adminTableBody">
+                    <!-- JavaScript sẽ render danh sách quản trị ở đây -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="java/admin.js"></script>
+</body>
+</html>

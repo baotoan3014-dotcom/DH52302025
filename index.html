@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toàn Store - Điện Thoại Chính Hãng</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1 class="logo">Toàn <span>Store</span></h1>
+            <nav>
+                <a href="#" class="active">Trang Chủ</a>
+                <a href="#products">Sản Phẩm</a>
+                <a href="labs.html">Lab Thực Hành</a> <button id="cartBtn" class="cart-icon-btn" onclick="openCartModal()">
+                🛒 Giỏ Hàng (<span id="cartCount">0</span>)
+    </button>
+</nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Công Nghệ Đột Phá, Dẫn Đầu Xu Hướng</h2>
+            <p>Trải nghiệm các dòng điện thoại mới nhất với ưu đãi trả góp 0% và bảo hành chính hãng lên đến 24 tháng.</p>
+            <a href="#products" class="btn">Mua Ngay</a>
+        </div>
+    </section>
+
+    <main class="container" id="products">
+        <h2 class="section-title">Sản Phẩm Nổi Bật</h2>
+        <div class="product-grid" id="productGrid">
+            </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Toàn Store.</p>
+        </div>
+    </footer>
+
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-body">
+                <div class="modal-left">
+                    <img id="modalImg" src="" alt="">
+                </div>
+                <div class="modal-right">
+                    <h2 id="modalName">Tên sản phẩm</h2>
+                    <p class="modal-price" id="modalPrice">0 đ</p>
+                    
+                    <div class="modal-section">
+                        <h4>Chọn dung lượng:</h4>
+                        <div class="storage-selection" id="modalStorages"></div>
+                    </div>
+
+                    <div class="modal-section">
+                        <h4>Chọn màu sắc:</h4>
+                        <div class="color-selection" id="modalColors"></div>
+                        <p class="selected-color-text">Đã chọn: <span id="modalSelectedColor">-</span></p>
+                    </div>
+
+                    <div class="modal-section">
+                        <h4>Thông số kỹ thuật:</h4>
+                        <ul class="specs-list" id="modalSpecs"></ul>
+                    </div>
+
+                    <button class="btn btn-block" id="modalBuyBtn">Thêm Vào Giỏ Hàng</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="cartModal" class="modal">
+        <div class="modal-content" style="max-width: 600px;">
+            <span class="close-modal" onclick="closeCartModal()">&times;</span>
+            <h2 style="margin-bottom: 20px; border-bottom: 2px solid #333; padding-bottom: 10px;">Giỏ Hàng Của Bạn</h2>
+            
+            <div id="cartItemsList">
+                </div>
+
+            <div class="cart-summary">
+                <h3>Tổng tiền: <span id="cartTotalPrice" style="color: #dc3545;">0 đ</span></h3>
+                <div style="display: flex; gap: 10px; margin-top: 15px;">
+                    <button class="btn" style="background: #6c757d;" onclick="clearCart()">Xóa Sạch Giỏ Hàng</button>
+                    <button class="btn" style="flex: 1;" onclick="alert('Tính năng thanh toán đang được phát triển!')">Thanh Toán Ngay</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="java/main.js"></script>
+</body>
+</html>
